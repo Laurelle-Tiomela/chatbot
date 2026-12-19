@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assistant analytique | KIT Financial Partners</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+       
+        <header class="header">
+
+            <div class="logo">
+                <div class="logo-icon">K</div>
+
+                <div class="logo-text">
+                    <h1>KIT Financial Partners</h1>
+                    <p>Votre assistant métier</p>
+                </div>
+            </div>
+
+
+        </header>
+
+
+        
+        <main class="main-content">
+
+            <section class="welcome-section">
+
+                <h2>Bonjour ! Bienvenue sur votre assistant personnel.</h2>
+
+                <p>
+                    Posez vos questions sur les activités de KIT Financial Partners.
+                    Je suis là pour vous aider à consulter et analyser vos données métier.
+                </p>
+
+            </section>
+
+
+            
+            <section class="suggestions">
+
+                <h3>Quelques questions que vous pouvez poser :</h3>
+
+                <div class="suggestion-list">
+
+                    <button class="suggestion"
+                        data-question="Combien de contrats ont été produits ce mois-ci ?">
+                        Combien de contrats ont été produits ce mois-ci ?
+                    </button>
+
+                    <button class="suggestion"
+                        data-question="Combien avons-nous de nouveaux clients ?">
+                        Combien avons-nous de nouveaux clients ?
+                    </button>
+
+                    <button class="suggestion"
+                        data-question="Quel est le montant total des primes ?">
+                        Quel est le montant total des primes ?
+                    </button>
+
+                    <button class="suggestion"
+                        data-question="Quels contrats expirent bientôt ?">
+                        Quels contrats expirent bientôt ?
+                    </button>
+
+                    <button class="suggestion"
+                        data-question="Quelle est la répartition des contrats par statut ?">
+                        Quelle est la répartition des contrats par statut ?
+                    </button>
+
+                </div>
+
+            </section>
+
+
+           
+            <section class="chat-container">
+
+                <div class="chat-header">
+                    <div>
+                        <h3>Conversation</h3>
+                        <p>Échangez avec votre assistant analytique</p>
+                    </div>
+
+                    <button id="clear-chat" class="clear-button">
+                        Nouvelle conversation
+                    </button>
+                </div>
+
+
+                <div id="chat-messages" class="chat-messages">
+
+                    <div class="message bot-message">
+
+                        <div class="avatar">K</div>
+
+                        <div class="message-content">
+                            Bonjour ! Je suis votre assistant analytique.
+                            Posez-moi une question concernant les contrats,
+                            les clients, les primes ou les statuts.
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                
+                <form id="chat-form" class="chat-input-area">
+
+                    <input
+                        type="text"
+                        id="question-input"
+                        placeholder="Écrivez votre question ici..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="send-button">
+                        Envoyer
+                        <span>➤</span>
+                    </button>
+
+                </form>
+
+                <p class="input-info">
+                    Les réponses sont générées à partir des données disponibles dans la base.
+                </p>
+
+            </section>
+
+        </main>
+
+
+       
+        <footer class="footer">
+
+            <p>
+                KIT Financial Partners |
+                Assistant analytique - Projet académique
+            </p>
+
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
